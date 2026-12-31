@@ -1,7 +1,7 @@
 ---
-title: "이상 탐지는 왜 분류로 풀면 안 될까"
+title: "이상 탐지를 Classification으로?"
 date: 2026-12-31 09:00:00 +0900
-description: 이상 표본이 적고, 다음에 올 이상이 어떻게 생겼는지 모를 때 생기는 일을 작은 실험으로 확인합니다.
+description: 이상 표본이 적고, 다음에 올 이상은 정형화 되어 있지 않다.
 categories: [이상 탐지, 기초]
 tags: [anomaly-detection, one-class, classification]
 math: true
