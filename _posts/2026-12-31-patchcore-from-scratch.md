@@ -1,6 +1,6 @@
 ---
 title: "PatchCore 직접 구현하기: 정상 패치를 1%만 기억해도 될까"
-date: 2026-12-31 09:20:00 +0900
+date: 2026-12-31 14:00:00 +0900
 description: PatchCore의 핵심을 직접 구현해 VisA 12종에서 평가하고, 잘 찾는 경우와 놓치는 경우를 살펴봅니다.
 categories: [이상 탐지, 방법]
 tags: [anomaly-detection, patchcore, visa, coreset]
