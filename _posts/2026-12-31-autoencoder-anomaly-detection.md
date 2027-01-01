@@ -1,7 +1,6 @@
 ---
-title: "AutoEncoder를 통한 이상 탐지: 정상만 배우면 이상은 못 만들까?"
+title: "AutoEncoder를 통한 이상 탐지"
 date: 2026-12-31 13:00:00 +0900
-description: 정상만 학습한 AutoEncoder가 이상을 얼마나 따라 만드는지, 왜 PatchCore보다 약한지 VisA 12종에서 확인합니다.
 categories: [이상 탐지, 방법]
 tags: [anomaly-detection, autoencoder, reconstruction, visa]
 math: true
