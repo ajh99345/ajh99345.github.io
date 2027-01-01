@@ -1,5 +1,5 @@
 ---
-title: "AutoEncoder를 통한 이상 탐지"
+title: "3. AutoEncoder를 통한 이상 탐지"
 date: 2026-12-31 13:00:00 +0900
 categories: [이상 탐지, 방법]
 tags: [anomaly-detection, autoencoder, reconstruction, visa]

@@ -1,5 +1,5 @@
 ---
-title: "EfficientAD 직접 구현하기: 정상만 배운 학생은 이상에서 틀린다"
+title: "6. EfficientAD 직접 구현하기: 정상만 배운 학생은 이상에서 틀린다"
 date: 2026-12-31 17:11:00 +0900
 description: EfficientAD를 직접 구현해 VisA 12종에서 평가하고, 세 가지 장치가 각각 도움이 되는지, 사진 한 장에 얼마나 걸리는지 재 봅니다.
 categories: [이상 탐지, 방법]

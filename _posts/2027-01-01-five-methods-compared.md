@@ -1,5 +1,5 @@
 ---
-title: "이상 탐지 다섯 방법 비교: 무엇을 언제 쓸까"
+title: "8. 이상 탐지 다섯 방법 비교: 무엇을 언제 쓸까"
 date: 2027-01-01 11:27:00 +0900
 description: AutoEncoder, PaDiM, PatchCore, EfficientAD, FastFlow를 같은 조건에서 비교하고, 제품과 결함 크기에 따라 무엇이 달라지는지, 방법을 합치면 나아지는지 확인합니다.
 categories: [이상 탐지, 비교]
