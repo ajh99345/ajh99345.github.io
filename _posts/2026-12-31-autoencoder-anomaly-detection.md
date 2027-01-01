@@ -40,7 +40,7 @@ self.decoder = nn.Sequential(nn.Conv2d(z, 256, 1), *[up(a, b) for a, b in zip(ch
 
 $z$는 4, 32, 256 세 가지입니다. 사진 한 장(숫자 196,608개)을 각각 256개, 2,048개, 16,384개로 줄이는 셈입니다. 모델마다 32장씩 2,000번 학습했고, cashew 기준으로 RTX 3090에서 22~27초가 걸렸습니다.
 
-데이터 분할, 임계값을 정하는 방법, 지표는 [PatchCore 글](/posts/patchcore-from-scratch/)과 똑같이 맞췄습니다.
+데이터 분할, 임계값을 정하는 방법, 지표는 [PatchCore 글](/posts/patchcore-from-scratch/)과 똑같이 맞췄습니다. 비교 대상인 PatchCore는 정상 사진의 작은 조각(패치)을 모아 두고 가장 가까운 것까지의 거리를 재는 방법입니다. 5편에서 자세히 다룹니다.
 
 ## 결과
 

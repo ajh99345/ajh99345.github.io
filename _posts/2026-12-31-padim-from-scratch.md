@@ -8,7 +8,7 @@ math: true
 ---
 
 ![PaDiM은 새 사진의 칸을 정상 사진의 같은 칸하고만 비교하고, PatchCore는 모아 둔 정상 패치 전부와 비교한다](/assets/img/posts/padim/position-vs-global.webp){: width="1600" height="900" }
-_PaDiM과 [PatchCore](/posts/patchcore-from-scratch/)의 차이. 이 글에서는 위치를 고정하는 선택이 언제 득이 되고 언제 무너지는지 재 봅니다. 저장 크기는 그림의 설명과 달리 PaDiM이 훨씬 컸습니다([비용](#비용-저장할-것이-의외로-많다))_
+_PaDiM과 [PatchCore](/posts/patchcore-from-scratch/)의 차이. PatchCore는 다음 글에서 자세히 다룹니다. 이 글에서는 위치를 고정하는 선택이 언제 득이 되고 언제 무너지는지 재 봅니다. 저장 크기는 그림의 설명과 달리 PaDiM이 훨씬 컸습니다([비용](#비용-저장할-것이-의외로-많다))_
 
 ## 방법
 
@@ -76,7 +76,7 @@ _PaDiM과 PatchCore의 이상 지도. PaDiM 점수가 중간쯤인 이상 사진
 
 ## 무엇이 도움이 되었을까
 
-PatchCore 글에서 쓴 특징(`layer2`와 `layer3`, 32×32칸)에서 550개를 골라, 분포를 표현하는 방법만 바꿨습니다.
+다음 PatchCore 글에서 쓰는 특징(`layer2`와 `layer3`, 32×32칸)에서 550개를 골라, 분포를 표현하는 방법만 바꿨습니다.
 
 | 정상을 기억하는 방법 | 영상 AUROC | AUPRO |
 |---|---:|---:|
