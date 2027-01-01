@@ -7,9 +7,8 @@ tags: [anomaly-detection, padim, mahalanobis, visa]
 math: true
 ---
 
-[PatchCore](/posts/patchcore-from-scratch/)는 정상 패치를 모아 두고, 새 패치를 그 **전부와** 비교합니다. 그런데 공장의 카메라는 대개 고정되어 있고 제품도 늘 같은 자리에 놓입니다. 그렇다면 왼쪽 위 칸은 정상 사진의 왼쪽 위 칸하고만 비교하면 되지 않을까요?
-
-PaDiM이 바로 그렇게 합니다. PatchCore보다 먼저 나온 방법이고, 정상 패치를 저장하는 대신 **칸마다 정상의 분포**를 구해 둡니다. 이번 글에서는 이 선택이 언제 득이 되고 언제 무너지는지 재 봅니다.
+![PaDiM은 새 사진의 칸을 정상 사진의 같은 칸하고만 비교하고, PatchCore는 모아 둔 정상 패치 전부와 비교한다](/assets/img/posts/padim/position-vs-global.webp){: width="1600" height="900" }
+_PaDiM과 [PatchCore](/posts/patchcore-from-scratch/)의 차이. 이 글에서는 위치를 고정하는 선택이 언제 득이 되고 언제 무너지는지 재 봅니다. 저장 크기는 그림의 설명과 달리 PaDiM이 훨씬 컸습니다([비용](#비용-저장할-것이-의외로-많다))_
 
 ## 방법
 
